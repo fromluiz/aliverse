@@ -57,7 +57,7 @@ export function Navbar() {
         <div className="flex items-center gap-2 sm:gap-3">
           {/* GitHub Star Button */}
           <a
-            href="https://github.com/atluixx/aliverse"
+            href="https://github.com/fromluiz/aliverse"
             target="_blank"
             rel="noopener noreferrer"
             className={buttonVariants({
